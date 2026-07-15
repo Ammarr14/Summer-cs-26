@@ -1,0 +1,48 @@
+3Blue1Brown – Video 3: Linear Combinations & Span
+Linear Combination
+A vector formed by scaling and adding other vectors.
+Formula: v = a₁v₁ + a₂v₂ + ...
+Scalars are numbers that multiply vectors.
+Span
+The set of all vectors that can be formed from linear combinations.
+Represents every point reachable using the given vectors.
+One vector → spans a line.
+Two independent vectors → span a plane.
+Three independent vectors → span 3D space.
+Key Points
+Independent vectors increase the span.
+Dependent vectors do not add new directions.
+3Blue1Brown – Video 3: Linear Combinations & Span
+Linear Combination
+A vector formed by scaling and adding other vectors.
+Formula: v = a₁v₁ + a₂v₂ + ...
+Scalars are numbers that multiply vectors.
+Span
+The set of all vectors that can be formed from linear combinations.
+Represents every point reachable using the given vectors.
+One vector → spans a line.
+Two independent vectors → span a plane.
+Three independent vectors → span 3D space.
+Key Points
+Independent vectors increase the span.
+Dependent vectors do not add new directions.
+3Blue1Brown – Video 4: Bases
+Linear Independence
+Vectors are linearly independent if none can be written as a combination of the others.
+Each vector contributes a unique direction.
+Linear Dependence
+A vector can be expressed using the others.
+Dependent vectors are redundant.
+Basis
+A set of vectors that:
+are linearly independent, and
+span the entire vector space.
+A basis is the minimum set of vectors needed to describe every vector in the space.
+Standard Basis
+ℝ²: (1,0), (0,1)
+ℝ³: (1,0,0), (0,1,0), (0,0,1)
+Dimension
+Number of vectors in a basis.
+Line = 1D
+Plane = 2D
+Space = 3D
